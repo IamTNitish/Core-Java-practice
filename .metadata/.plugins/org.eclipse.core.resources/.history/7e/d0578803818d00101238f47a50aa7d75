@@ -1,0 +1,23 @@
+package com.nitish.oops;
+
+public class MotorBike {
+
+	// state
+	private int speed;
+
+	// behaviour
+	void setSpeed(int speed) {
+		this.speed = speed;
+	}
+
+	int getSpeed() {
+
+		return;
+
+	}
+
+	void start() {
+
+	}
+
+}

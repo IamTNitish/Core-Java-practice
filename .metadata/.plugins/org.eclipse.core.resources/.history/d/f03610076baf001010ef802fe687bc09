@@ -1,0 +1,13 @@
+package com.nitish.api.e;
+
+import java.util.List;
+
+public class TypeInferencesRunner {
+
+	public static void main(String[] args) {
+
+		List<String> names1 = List.of("nitish", "Ravi");
+
+	}
+
+}

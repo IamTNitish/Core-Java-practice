@@ -1,0 +1,9 @@
+package com.nitish.concurrency;
+
+public class BiCounter {
+	
+	private int i = 0;
+	private int j = 0;
+	
+
+}

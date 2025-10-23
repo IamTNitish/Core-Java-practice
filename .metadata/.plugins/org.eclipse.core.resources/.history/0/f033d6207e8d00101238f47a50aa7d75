@@ -1,0 +1,17 @@
+package com.nitish.oops;
+
+public class BookRunner {
+
+	public static void main(String[] args) {
+
+		Book artOfComputerProgramming = new Book();
+		Book cleanCode = new Book();
+
+		artOfComputerProgramming.setCopies(20);
+		cleanCode.setCopies(30);
+
+		System.out.println("Copies of Art of computer is " + artOfComputerProgramming.copiesOfBook);
+
+	}
+
+}

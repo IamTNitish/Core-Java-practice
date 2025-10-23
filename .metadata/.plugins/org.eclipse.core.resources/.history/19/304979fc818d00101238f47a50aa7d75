@@ -1,0 +1,10 @@
+package com.nitish.oops;
+
+public class Book {
+
+	private int copiesOfBook;
+
+	void setCopies(int copiesOfBook) {
+		this.copiesOfBook = copiesOfBook;
+	}
+}

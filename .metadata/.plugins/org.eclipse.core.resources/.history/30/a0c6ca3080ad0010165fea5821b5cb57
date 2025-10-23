@@ -1,0 +1,19 @@
+package files;
+
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+
+public class DirectoryScanRunner {
+
+	public static void main(String[] args) throws IOException {
+		Path newDir = Paths.get(".");
+		// Files.list(newDir).forEach(System.out::println);
+
+		Files.walk(newDir, 3).forEach(System.out::println);
+
+
+	}
+
+}

@@ -1,0 +1,4 @@
+module com.nitish.consumer {
+	
+	requires com.nitish.service.provider;
+}

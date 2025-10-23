@@ -1,0 +1,39 @@
+package com.nitish.api.a;
+
+import java.util.List;
+import java.util.concurrent.CopyOnWriteArrayList;
+import java.util.concurrent.locks.Lock;
+import java.util.concurrent.locks.ReentrantLock;
+
+public class CopyOfApiRunner {
+
+	public synchronized static void main(String[] args) {
+		
+		Lock lock = new ReentrantLock();
+
+		List<String> names = new CopyOnWriteArrayList<>();
+		names.add("nitish");
+		names.add("Santosh");
+		names.add("NotAllowed");
+		
+		for (String s : names) {
+			lock.lock();
+			names.add("Salman");
+		}
+		lock.unlock();
+
+		List<String> copyOfNames = List.copyOf(names);
+
+		doNotChange(copyOfNames);
+
+		System.out.println(copyOfNames);
+
+
+	}
+
+	private static void doNotChange(List<String> names) {
+
+
+	}
+
+}

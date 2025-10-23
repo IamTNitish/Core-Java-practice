@@ -1,0 +1,10 @@
+package com.Nitish.oopslevel2;
+
+public class BookRunner {
+
+	public static void main(String[] args) {
+		Books book = new Books(123, "OOPS", "Nitish");
+
+	}
+
+}

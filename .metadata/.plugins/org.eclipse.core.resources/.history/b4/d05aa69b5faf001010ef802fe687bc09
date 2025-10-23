@@ -1,0 +1,12 @@
+package com.nitish.api.b;
+
+import java.nio.file.Paths;
+
+public class FileReadWriteRunner {
+
+	public static void main(String[] args) {
+		Path path = Paths.get("./resources/Sample.txt");
+
+	}
+
+}

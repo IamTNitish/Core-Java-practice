@@ -1,0 +1,15 @@
+package com.nitish.api.f;
+
+public class SwitchExpressionRunner {
+	
+	public static String dayOfWeek(int day) {
+		String dayOfWeek = "";
+	}
+
+	public static void main(String[] args) {
+
+
+		
+	}
+
+}

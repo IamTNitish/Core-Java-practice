@@ -1,0 +1,65 @@
+package com.nitish.arraysPractice;
+
+import java.math.BigDecimal;
+
+public class Student {
+
+
+	private int listOfMarks[];
+	private String name;
+
+	Student(String name, int[] listOfMarks) {
+
+		this.name = name;
+		this.listOfMarks = listOfMarks;
+
+	}
+
+	public int getNumberOfMarks() {
+
+		int numberOfMarks = listOfMarks.length;
+		return numberOfMarks;
+		
+	}
+
+	public int getTotalSumOfMarks() {
+		int sum = 0;
+		for (int totalMarks : listOfMarks) {
+			sum += totalMarks;
+		}
+		return sum;
+	}
+
+	public int getMaximumMarks() {
+
+		int maximum = Integer.MIN_VALUE;
+		for (int maxMarks : listOfMarks) {
+			if (maxMarks > maximum) {
+				maximum = maxMarks;
+			}
+
+		}
+		return maximum;
+
+	}
+
+	public int getMinumumMarks() {
+		int min = Integer.MAX_VALUE;
+		for (int minMarks : listOfMarks) {
+			if (minMarks < min) {
+				min = minMarks;
+			}
+
+		}
+		return min;
+	}
+
+	public BigDecimal getAverageMarks() {
+		int sum = getTotalSumOfMarks();
+		int number = getNumberOfMarks();
+		BigDecimal average = new BigDecimal(sum).divide(new BigDecimal(number));
+
+		return null;
+	}
+
+}

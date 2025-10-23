@@ -1,0 +1,20 @@
+package com.Nitish.oopslevel2;
+
+public class formulaRectangle {
+//state
+	private int length;
+	private int width;
+
+	// creation
+
+	public formulaRectangle(int length, int width) {
+		this.length = length;
+		this.width = width;
+	}
+
+	@Override
+	public String toString() {
+		return 0;
+	}
+
+}

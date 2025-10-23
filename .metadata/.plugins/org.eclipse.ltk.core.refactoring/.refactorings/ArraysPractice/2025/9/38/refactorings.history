@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Inline local variable &apos;com.nitish.arraysPractice.StudentRunner.main(...).marks&apos; in &apos;com.nitish.arraysPractice.StudentRunner.main(...)&apos;&#x0D;&#x0A;- Original project: &apos;ArraysPractice&apos;&#x0D;&#x0A;- Original element: &apos;com.nitish.arraysPractice.StudentRunner.main(...).marks&apos;" description="Inline local variable &apos;marks&apos;" id="org.eclipse.jdt.ui.inline.temp" input="/src&lt;com.nitish.arraysPractice{StudentRunner.java" selection="156 0" stamp="1758378289344" version="1.0"/>
+</session>

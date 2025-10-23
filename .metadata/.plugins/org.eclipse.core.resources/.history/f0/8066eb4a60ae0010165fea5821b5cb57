@@ -1,0 +1,10 @@
+package com.nitish.concurrency;
+
+public class CopyOnWriteArrayListRunner {
+
+	public static void main(String[] args) {
+		List list = new CopyOnWriteArrayList<String>();
+
+	}
+
+}

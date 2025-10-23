@@ -1,0 +1,31 @@
+package com.nitish.arraysPractice;
+
+public class Student {
+
+
+	private int listOfMarks[];
+	private String name;
+
+	Student(String name, int[] listOfMarks) {
+
+		this.name = name;
+		this.listOfMarks = listOfMarks;
+
+	}
+
+	public int getNumberOfMarks() {
+
+		int numberOfMarks = listOfMarks.length;
+		return numberOfMarks;
+		
+	}
+
+	public int getTotalSumOfMarks() {
+		int sum;
+		for (int totalMarks : listOfMarks) {
+			sum += totalMarks;
+		}
+	}
+
+
+}

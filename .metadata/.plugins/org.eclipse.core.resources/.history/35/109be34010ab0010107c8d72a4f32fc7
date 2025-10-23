@@ -1,0 +1,18 @@
+package com.nitish.exceptions;
+
+import java.util.Scanner;
+
+public class finallyRunner {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+
+		int[] numbers = { 1, 2, 3, 4 };
+		
+		int numbers[5];
+
+		sc.close();
+
+	}
+
+}

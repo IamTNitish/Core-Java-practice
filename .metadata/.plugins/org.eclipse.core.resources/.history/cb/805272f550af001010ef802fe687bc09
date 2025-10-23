@@ -1,0 +1,9 @@
+package com.nitish.consumer;
+
+public class MySortingUtilConsumer {
+	
+	public static void main(String[] args) {
+		MySortingUtil util = new MySortingUtil();
+	}
+
+}

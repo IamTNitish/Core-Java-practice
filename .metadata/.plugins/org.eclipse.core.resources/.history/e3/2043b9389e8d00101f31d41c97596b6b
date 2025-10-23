@@ -1,0 +1,21 @@
+package com.nitish.oops;
+
+public class MotorBikeRunner {
+
+	public static void main(String[] args) {
+		MotorBike ducati = new MotorBike();
+		MotorBike honda = new MotorBike();
+
+		ducati.start();
+		honda.start();
+		
+		ducati.setSpeed(100);
+		System.out.println("SPeed of ducati " + ducati.getSpeed());
+		// honda.setSpeed(80);
+
+		System.out.println("Speed of honda is " + honda.getSpeed());
+
+
+	}
+
+}

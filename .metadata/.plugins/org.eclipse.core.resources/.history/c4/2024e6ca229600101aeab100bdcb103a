@@ -1,0 +1,15 @@
+package com.nitish.arraysPractice;
+
+public class Student {
+
+	int numberOfMarks;
+
+	Student(int name, int listOfMarks[]) {
+
+	}
+
+	getNumberOfMarks() {
+		
+	}
+
+}

@@ -1,0 +1,8 @@
+package com.Nitish.oopslevel2;
+
+public class formulaRectangle {
+
+	private int length;
+	private int width;
+
+}

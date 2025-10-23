@@ -1,0 +1,20 @@
+package com.nitish.enums;
+
+enum Season {
+	WINTER, summer, SPRING, FALL;
+}
+
+public class EnumRunner {
+
+	public static void main(String[] args) {
+		Season season = Season.WINTER;
+
+		Season season1 = Season.valueOf("SPRING");
+
+		System.out.println(Season.values());
+
+
+	}
+
+
+}

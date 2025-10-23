@@ -1,0 +1,12 @@
+package com.Nitish.oopslevel2;
+
+import java.awt.Rectangle;
+
+public class RectangleRunner {
+
+	public static void main(String[] args) {
+		Rectangle rectangle = new Rectangle();
+
+	}
+
+}

@@ -1,0 +1,21 @@
+package com.nitish.api.f;
+
+public class SwitchExpressionRunner {
+
+	public static String dayOfWeek(int day) {
+		String dayOfWeek = "";
+
+		switch (day) {
+		case 0 -> "Sunday";
+		}
+
+		return null;
+	}
+
+	public static void main(String[] args) {
+
+
+
+	}
+
+}

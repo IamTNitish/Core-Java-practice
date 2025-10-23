@@ -1,0 +1,13 @@
+package com.Nitish.oopslevel2;
+
+public class Customer {
+//state
+	private String name;
+	private Address homeAddress;
+	private Address workAddress;
+
+	Customer(String name, Address homeAddress) {
+
+	}
+
+}

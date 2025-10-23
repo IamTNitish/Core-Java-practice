@@ -1,0 +1,13 @@
+package com.nitish.concurrency;
+
+public class ConcurrentMapRunner {
+
+	public static void main(String[] args) {
+		
+		Map<Character, LongAdder> occurances = new Hashtable<>();
+
+		String Str = "ABC ABC ABC";
+
+	}
+
+}

@@ -1,0 +1,10 @@
+package com.Nitish.oopslevel2;
+
+public class RectangleRunner {
+
+	public static void main(String[] args) {
+		Rectangles rectangle = new Rectangles();
+
+	}
+
+}

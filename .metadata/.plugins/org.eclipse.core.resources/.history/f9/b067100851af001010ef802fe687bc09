@@ -1,0 +1,11 @@
+package com.nitish.consumer;
+
+import com.nitish.sorting.util.MySortingUtil;
+
+public class MySortingUtilConsumer {
+
+	public static void main(String[] args) {
+		MySortingUtil util = new MySortingUtil();
+	}
+
+}

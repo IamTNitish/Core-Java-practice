@@ -1,0 +1,23 @@
+package com.nitish.api.f;
+
+public class SwitchExpressionRunner {
+
+	public static String dayOfWeek(int day) {
+		String daysOfWeek = 	switch (day) {
+		case 0 -> "Sunday";
+		case 1 -> "Monday";
+		case 2 -> "Tuseday";
+		default -> throw new IllegalArgumentException("Unexpected value: " + day);
+		};
+
+		return daysOfWeek;
+	}
+
+	public static void main(String[] args) {
+
+		System.out.println(dayOfWeek().daysOfWeek);
+
+
+	}
+
+}

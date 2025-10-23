@@ -1,0 +1,22 @@
+package com.nitish.arraysPractice;
+
+public class Student {
+
+	int numberOfMarks;
+	private int listOfMarks[];
+	private String name;
+
+	Student(String name, int[] listOfMarks) {
+
+		this.name = name;
+		this.listOfMarks = listOfMarks;
+
+	}
+
+	public void getNumberOfMarks() {
+
+		this.numberOfMarks = listOfMarks.length;
+		
+	}
+
+}

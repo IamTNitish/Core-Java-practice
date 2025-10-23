@@ -1,0 +1,20 @@
+package com.nitish.arraysPractice;
+
+public class StringRunner {
+
+	public static void main(String[] args) {
+
+		String[] daysOfWeek = { "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday" };
+
+		String longest = "";
+		for (String day : daysOfWeek) {
+           dayLength = day.length();
+			if(>longest.length()) {
+				
+			}
+
+		}
+
+	}
+
+}

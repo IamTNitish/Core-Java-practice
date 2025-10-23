@@ -1,0 +1,15 @@
+package com.nitish.enums;
+
+enum Season {
+	WINTER, summer, SPRING, FALL;
+}
+
+public class EnumRunner {
+
+	public static void main(String[] args) {
+		Season season = "Garbage";
+
+
+	}
+
+}

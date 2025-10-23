@@ -1,0 +1,8 @@
+package com.nitish.oops;
+
+public class Book {
+
+	private int copiesOfBook;
+
+	
+}

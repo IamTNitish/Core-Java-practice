@@ -1,0 +1,13 @@
+package com.nitish.sorting.util;
+
+import java.util.List;
+
+public class MySortingUtil {
+
+	public List<String> sort(List<String> names) {
+
+		return names;
+
+	}
+
+}

@@ -1,0 +1,10 @@
+package com.nitish.exceptions;
+
+public class CheckedExceptionRunner {
+
+	public static void main(String[] args) {
+		Thread.sleep(2000);
+
+	}
+
+}

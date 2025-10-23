@@ -1,0 +1,13 @@
+package com.Nitish.oopslevel2;
+
+public class formulaRectangle {
+
+	private int length;
+	private int width;
+
+	public formulaRectangle(int length, int width) {
+		this.length = length;
+		this.width = width;
+	}
+
+}

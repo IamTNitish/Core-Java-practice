@@ -1,0 +1,16 @@
+package com.nitish.oops;
+
+public class BiNumber {
+	
+	int a;
+	int b;
+	
+	BiNumber(int a, int b) {
+		
+		this.a= a;
+		this.b = b;
+	}
+	
+
+
+}

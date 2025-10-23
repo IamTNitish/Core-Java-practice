@@ -1,0 +1,5 @@
+package com.nitish.exceptions;
+
+public class ThrowingExceptionRunner {
+
+}

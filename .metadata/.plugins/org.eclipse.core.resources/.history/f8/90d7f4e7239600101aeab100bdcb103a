@@ -1,0 +1,11 @@
+package com.nitish.arraysPractice;
+
+public class StudentRunner {
+
+	public static void main(String[] args) {
+     
+		Student students = new Student("Nitish", [90,70,85]);
+
+	}
+
+}

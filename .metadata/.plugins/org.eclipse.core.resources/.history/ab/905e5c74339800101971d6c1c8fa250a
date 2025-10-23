@@ -1,0 +1,9 @@
+package com.Nitish.oopslevel2;
+
+public class Review {
+
+	int id;
+	String description;
+	int rating;
+	
+}

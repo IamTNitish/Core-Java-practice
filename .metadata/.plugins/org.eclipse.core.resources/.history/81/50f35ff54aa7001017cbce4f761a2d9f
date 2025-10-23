@@ -1,0 +1,24 @@
+package com.nitish.multithreading;
+
+public class ThreadBasicsRunner {
+
+	public static void main(String[] args) {
+
+		for (int i = 101; i <= 199; i++) {
+			System.out.print(i + " ");
+
+			System.out.print("\n Task1 done");
+		}
+
+
+		for (int i = 200; i <= 211; i++) {
+			System.out.print(i + " ");
+		}
+
+		for (int i = 212; i <= 231; i++) {
+			System.out.print(i + " ");
+		}
+
+	}
+
+}

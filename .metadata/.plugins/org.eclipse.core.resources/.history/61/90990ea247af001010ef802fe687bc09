@@ -1,0 +1,27 @@
+package com.nitish.enums;
+
+import java.util.Arrays;
+
+enum Season {
+	WINTER(0), summer(1), SPRING(3), FALL(4);
+
+	private Season(int i) {
+		this.i = i;
+	}
+}
+
+public class EnumRunner {
+
+	public static void main(String[] args) {
+		Season season = Season.WINTER;
+
+		Season season1 = Season.valueOf("summer");
+		System.out.println(season1.ordinal());
+
+		System.out.println(Arrays.toString(Season.values()));
+
+
+	}
+
+
+}

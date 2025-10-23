@@ -1,0 +1,15 @@
+package com.nitish.consumer;
+
+import java.util.List;
+
+import com.nitish.sorting.util.MySortingUtil;
+
+public class MySortingUtilConsumer {
+
+	public static void main(String[] args) {
+		MySortingUtil util = new MySortingUtil();
+		util.sort(List.of("Apple", "Bat"));
+
+	}
+
+}

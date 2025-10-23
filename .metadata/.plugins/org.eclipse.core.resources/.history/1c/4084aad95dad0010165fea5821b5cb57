@@ -1,0 +1,17 @@
+package com.nitish.exceptions;
+
+public class ThrowingExceptionRunner {
+	
+	
+	class Amount{
+		
+		private String currency;
+		private int amount;
+	}
+	 
+	public static void main(String[] args) {
+		
+		
+	}
+
+}

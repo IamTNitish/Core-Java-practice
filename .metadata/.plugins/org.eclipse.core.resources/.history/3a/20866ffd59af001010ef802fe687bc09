@@ -1,0 +1,6 @@
+module com.nitish.consumer {
+
+	// requires com.nitish.service.provider;
+	exports com.nitish.consumer;
+	requires java.logging;
+}
